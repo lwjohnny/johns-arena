@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John's Arena — John Mwaura</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- SECTION 1: Header with My Name -->
+  <header>
+    <h1>John's Arena</h1>
+    <p>Created by <strong>John Mwaura</strong> &bull; eFootball &amp; PUBG Mobile</p>
+  </header>
+
+  <main>
+    <!-- SECTION 2: Filter Buttons & Picture Cards -->
+    <section id="cards-section">
+      <h2>My Favorite Setups</h2>
+      <div class="buttons">
+        <button type="button" onclick="showSetups('All')">All</button>
+        <button type="button" onclick="showSetups('eFootball')">eFootball</button>
+        <button type="button" onclick="showSetups('PUBG Mobile')">PUBG Mobile</button>
+      </div>
+      <div id="cards-box" class="grid"></div>
+    </section>
+
+    <!-- SECTION 3: Join Friend Group -->
+    <section id="join-section" class="box">
+      <h2>Join My Friend Group</h2>
+      <p>Enter your username and pick either PUBG Mobile or eFootball.</p>
+
+      <div class="tabs">
+        <button type="button" class="tab-btn active" data-game="PUBG Mobile">PUBG Mobile</button>
+        <button type="button" class="tab-btn" data-game="eFootball">eFootball</button>
+      </div>
+
+      <form id="join-group-form">
+        <label for="username-input">
+          Username:
+          <input type="text" id="username-input" placeholder="Enter your username" required />
+        </label>
+
+        <label for="game-select">
+          Selected Game:
+          <select id="game-select" required>
+            <option value="PUBG Mobile" selected>PUBG Mobile</option>
+            <option value="eFootball">eFootball</option>
+          </select>
+        </label>
+
+        <button type="submit">Join Group</button>
+      </form>
+
+      <p id="join-output">Status will appear here.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>John Mwaura Mukuria &bull; BCIT 2132 Assignment 1</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

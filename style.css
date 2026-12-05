@@ -1,0 +1,81 @@
+/* SECTION 1: Colors & Page Setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0d1321;
+  color: #f8fafc;
+}
+
+header, footer {
+  background-color: #162033;
+  padding: 16px 24px;
+  text-align: center;
+}
+
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* SECTION 2: Picture Cards Grid */
+.buttons {
+  margin-bottom: 16px;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #00b4d8;
+  color: #08121e;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f59e0b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background-color: #162033;
+  border-left: 4px solid #f59e0b;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* SECTION 3: Calculator Box */
+.box {
+  margin-top: 28px;
+  background-color: #162033;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  margin-top: 4px;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #334155;
+  background-color: #0d1321;
+  color: #f8fafc;
+}
